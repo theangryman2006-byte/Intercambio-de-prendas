@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Character Fusion",
+  "description": "Upload a character image and a product image, and this app will use Gemini Nano Banana to generate a new image of the character using the product, maintaining the original aspect ratio.",
+  "requestFramePermissions": []
+}
